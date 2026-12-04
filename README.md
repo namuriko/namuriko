@@ -61,7 +61,6 @@
 <p>✓ <a href="https://github.com/namuriko/sql-queries">SQL Practice & Data Analysis</a></p> 
 <p>✓ <a href='https://github.com/namuriko/-sql-ex.com.git'> More SQL Practice</a></p>
 <p>✓ <a href="https://github.com/namuriko/python-learning">Python Fundamentals</a></p>
-s
 <td width="50%" valign="top">
 
 <h3>About My Experience</h3>
