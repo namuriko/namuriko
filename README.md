@@ -1,15 +1,3 @@
-<!-- NAMURIKO | NEON QA PORTFOLIO -->
-<p align="center">
-  <img src="assets/namuriko_banner.png"
-       width="100%"
-       alt="Namuriko — Quality Assurance Engineer">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Better_software-Happier_users-81465F?style=flat-square" alt="Better software. Happier users.">
-</p>
-
----
 
 <table>
 <tr>
